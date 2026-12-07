@@ -175,7 +175,6 @@ public record CityOfNight(
 														, e(50)
 														, e(Hash.class, e(0xE425CDF40718EA96L))
 												),
-												e(Hash.class, e(0xE425CDF40718EA9AL)),
 												e(TransformedCamera.class,
 														e(ThinLens.class, e(1.0 / 3), e(7.0), e(0.1)),
 														e((x, y) -> Affine3.IDENTITY
